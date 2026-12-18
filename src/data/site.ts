@@ -95,8 +95,13 @@ export const ACCESS_INFO = "";
    SHOW_PLANS = false até o HoloHacking estar pronto para receber assinantes
    (plano contratado, trava dos 7 dias). Textos copiados como vieram;
    a periodicidade de "Semestral" e "Anual" ainda precisa ser confirmada.
+   Os 7 dias grátis NÃO são de plano: são um teste no próprio HoloHacking,
+   sem cartão. Quem paga qualquer plano entra direto, sem período grátis.
 --------------------------------------------------------------------------- */
 export const SHOW_PLANS = false;
+/** Link do cadastro do teste grátis no HoloHacking (ainda não existe). */
+export const TRIAL_SIGNUP_URL = "";
+export const TRIAL_DAYS = 7;
 
 export type Plano = {
   id: string;
@@ -120,24 +125,24 @@ export const PLANS: Plano[] = [
     id: "mensal",
     name: "Mensal",
     price: "R$ 79,90 / mês",
-    details: "Assinatura · mensal · 7 dias grátis · Pix ou cartão",
-    trialDays: 7,
+    details: "Assinatura · mensal · Pix ou cartão",
+    trialDays: 0,
     checkoutUrl: "https://link-api.simplles.com/pay/5ee895f0-6626-47a8-9d2c-4620e514601f",
   },
   {
     id: "semestral",
     name: "Semestral",
     price: "R$ 69,90 / semestre",
-    details: "Assinatura · semestral · 7 dias grátis · Pix ou cartão",
-    trialDays: 7,
+    details: "Assinatura · semestral · Pix ou cartão",
+    trialDays: 0,
     checkoutUrl: "https://link-api.simplles.com/pay/f194677a-9586-4f8f-8a84-561e409044ee",
   },
   {
     id: "anual",
     name: "Anual",
     price: "R$ 49,90 / ano",
-    details: "Assinatura · anual · 7 dias grátis · Pix ou cartão",
-    trialDays: 7,
+    details: "Assinatura · anual · Pix ou cartão",
+    trialDays: 0,
     checkoutUrl: "https://link-api.simplles.com/pay/b499e1be-e9f8-449f-a982-b2d61c9083ce",
   },
 ];
