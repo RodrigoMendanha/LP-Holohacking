@@ -91,6 +91,58 @@ export const PAYMENT_METHODS = "";
 export const ACCESS_INFO = "";
 
 /* ---------------------------------------------------------------------------
+   PLANOS E CHECKOUT (Simplles) — guardados, ainda NÃO exibidos.
+   SHOW_PLANS = false até o HoloHacking estar pronto para receber assinantes
+   (plano contratado, trava dos 7 dias). Textos copiados como vieram;
+   a periodicidade de "Semestral" e "Anual" ainda precisa ser confirmada.
+--------------------------------------------------------------------------- */
+export const SHOW_PLANS = false;
+
+export type Plano = {
+  id: string;
+  name: string;
+  price: string;
+  details: string;
+  trialDays: number;
+  checkoutUrl: string;
+};
+
+export const PLANS: Plano[] = [
+  {
+    id: "unico",
+    name: "Preço único",
+    price: "R$ 497,00",
+    details: "Pagamento único · Pix ou cartão",
+    trialDays: 0,
+    checkoutUrl: "https://link-api.simplles.com/pay/96d3d65d-9419-4618-965b-e8f9659af236",
+  },
+  {
+    id: "mensal",
+    name: "Mensal",
+    price: "R$ 79,90 / mês",
+    details: "Assinatura · mensal · 7 dias grátis · Pix ou cartão",
+    trialDays: 7,
+    checkoutUrl: "https://link-api.simplles.com/pay/5ee895f0-6626-47a8-9d2c-4620e514601f",
+  },
+  {
+    id: "semestral",
+    name: "Semestral",
+    price: "R$ 69,90 / semestre",
+    details: "Assinatura · semestral · 7 dias grátis · Pix ou cartão",
+    trialDays: 7,
+    checkoutUrl: "https://link-api.simplles.com/pay/f194677a-9586-4f8f-8a84-561e409044ee",
+  },
+  {
+    id: "anual",
+    name: "Anual",
+    price: "R$ 49,90 / ano",
+    details: "Assinatura · anual · 7 dias grátis · Pix ou cartão",
+    trialDays: 7,
+    checkoutUrl: "https://link-api.simplles.com/pay/b499e1be-e9f8-449f-a982-b2d61c9083ce",
+  },
+];
+
+/* ---------------------------------------------------------------------------
    HOLOSCAN — números que aparecem na copy.
 --------------------------------------------------------------------------- */
 export const HOLOSCAN_QUESTIONS = 81;
